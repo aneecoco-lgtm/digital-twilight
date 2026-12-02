@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import MompreneurPhones from '../components/MompreneurPhones'
+import BrochureSignup from '../components/BrochureSignup'
 import './Mompreneur.css'
 
 // Set to the video's path (e.g. '/videos/mompreneur-process.mp4') once it's uploaded;
@@ -250,50 +251,16 @@ export default function Mompreneur() {
         <p className="mp-note">Tip: open it in Adobe Acrobat, Chrome or Preview to tick the boxes.</p>
       </section>
 
-      {/* ── Packages + About, side by side on wide screens ── */}
+      {/* ── Brochure + About, side by side on wide screens ── */}
       <div className="mp-duo">
-        {/* ── Packages ── */}
-        <section className="mp-section" id="packages">
+        {/* ── Brochure sign-up ── */}
+        <section className="mp-section" id="brochure">
           <div className="mp-head">
-            <span className="mp-label">Packages</span>
-            <h2 className="mp-title">Pick your package,<br /><em>I'll do the rest.</em></h2>
+            <span className="mp-label">Brochure</span>
+            <h2 className="mp-title">Get all the details,<br /><em>in one brochure.</em></h2>
+            <p className="mp-lede">Leave your email to download the full brochure: the packages and prices, what's included and how the three weeks work.</p>
           </div>
-          <div className="mp-packages">
-            <div className="mp-package mp-package--main">
-              <span className="mp-label">Brand Launch</span>
-              <div className="mp-price-block">
-                <p className="mp-price">CHF 4,580</p>
-                <p className="mp-instalment">Instalments possible</p>
-              </div>
-              <div className="mp-incl">
-                <span className="mp-included">What's included</span>
-                <ul>
-                  <li><strong>Logo and brand identity foundation</strong><span>A look that is clearly yours, ready for your website, social media and print.</span></li>
-                  <li><strong>Photo session and 20 photos</strong><span>Professional photos of you and your work, edited and ready to use.</span></li>
-                  <li><strong>3-page website</strong><span>Your online home, so clients can find you and get in touch.</span></li>
-                  <li><strong>Keep-It-Running Kit</strong><span>A 90-minute session and your personal AI toolkit, so you can create posts, update your website and answer clients on your own after launch.</span></li>
-                </ul>
-              </div>
-              <a href={BOOK_LINK} {...BOOK_LINK_PROPS} className="mp-btn mp-btn--solid">Book a free call</a>
-            </div>
-            <div className="mp-package mp-package--main">
-              <span className="mp-label">Brand Launch + Film</span>
-              <div className="mp-price-block">
-                <p className="mp-price">CHF 5,480</p>
-                <p className="mp-instalment">Instalments possible</p>
-              </div>
-              <div className="mp-incl">
-                <span className="mp-included">What's included</span>
-                <ul>
-                  <li><strong>Everything in Brand Launch</strong><span>Logo and brand identity foundation, photo session, 3-page website and the Keep-It-Running Kit.</span></li>
-                  <li><strong>A branding promo video</strong><span>A short film that introduces you and your brand, for your website and social media.</span></li>
-                  <li><strong>Keep-It-Running Kit</strong><span>A 90-minute session and your personal AI toolkit, so you can create posts, update your website and answer clients on your own after launch.</span></li>
-                </ul>
-              </div>
-              <a href={BOOK_LINK} {...BOOK_LINK_PROPS} className="mp-btn mp-btn--solid">Book a free call</a>
-            </div>
-          </div>
-          <p className="mp-note"><strong>Good to know:</strong> website hosting and domain are not included. I'll help you choose and set them up. Want more help after launch, like monthly content, an extra photo session or a new web page? Just ask on our call, and we'll find what fits.</p>
+          <BrochureSignup />
           <div className="mp-work" aria-label="Brands I've built">
             <div className="mp-work-strip">
               {WORK.map(w => (
@@ -339,8 +306,8 @@ export default function Mompreneur() {
         <div className="mp-story">
           <div className="mp-story-main">
             <div className="mp-story-photos">
-              {[1, 2, 3].map(n => (
-                <img key={n} src={`/images/mompreneur/enrieta-${n}.jpg`} alt={`Enrieta Power, photo ${n} of 3`} loading="lazy" width="1080" height="1350" />
+              {[1, 2, 4, 3].map((n, i) => (
+                <img key={n} src={`/images/mompreneur/enrieta-${n}.jpg`} alt={`Enrieta Power, photo ${i + 1} of 4`} loading="lazy" width="1080" height="1350" />
               ))}
             </div>
 

@@ -12,3 +12,10 @@
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]
 </IfModule>
+
+# Keep the brochure out of search results; it is offered through the sign-up form
+<IfModule mod_headers.c>
+  <Files "mompreneur-power-package.pdf">
+    Header set X-Robots-Tag "noindex"
+  </Files>
+</IfModule>

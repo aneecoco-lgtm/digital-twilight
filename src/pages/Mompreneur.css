@@ -468,6 +468,28 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* ── Brochure sign-up ── */
+.mp-signup, .mp-signup-done { padding: 32px; border: 2px solid var(--mp-accent); border-radius: 4px; background: var(--mp-soft); }
+.mp-signup-done { font-size: 18px; line-height: 1.6; color: var(--mp-ink); }
+.mp-signup-label { display: block; margin-bottom: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mp-ink); }
+.mp-signup-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.mp-signup-row input { flex: 1 1 220px; min-width: 0; padding: 14px 16px; font: inherit; font-size: 16px; color: var(--mp-ink); background: #fff; border: 1px solid var(--mp-line); border-radius: 2px; }
+.mp-signup-row input:focus-visible { outline: 2px solid var(--mp-ink); outline-offset: 1px; }
+.mp-signup-row button { cursor: pointer; font-family: inherit; }
+.mp-signup-row button:disabled { opacity: 0.6; cursor: default; }
+.mp-signup-consent { display: flex; align-items: flex-start; gap: 12px; margin-top: 20px; font-size: 14px; line-height: 1.6; color: var(--mp-ink); cursor: pointer; }
+.mp-signup-consent input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--mp-accent); }
+.mp-signup-consent a, .mp-signup-error a { color: var(--mp-accent-text); }
+.mp-signup .mp-note { margin-top: 16px; }
+.mp-signup-error { margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--mp-accent-text); }
+.mp-signup-trap { position: absolute; left: -9999px; }
+@media (max-width: 600px) {
+  .mp-signup, .mp-signup-done { padding: 22px; }
+  .mp-signup-row input, .mp-signup-row button { flex: 1 1 100%; }
+}
+
+.mp-signup-done { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+
 /* ── About ── */
 .mp-about {
   display: grid;
@@ -518,7 +540,7 @@
 .mp .mp-heart { position: absolute; top: 64px; right: 120px; width: clamp(110px, 11vw, 150px); height: auto; outline: none; }
 .mp-story-photos {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
 .mp-story {
@@ -734,7 +756,6 @@
   .mp-story-photos img { height: auto; aspect-ratio: 4 / 5; }
   .mp-story-gfx { grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: none; gap: 6px; }
   .mp-story-gfx img { height: auto; aspect-ratio: 1; }
-  .mp-story-photos img:first-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; object-position: center 25%; }
   .mp-week { grid-template-columns: 1fr; gap: 16px; }
   .mp-week-img { grid-column: auto; }
   .mp-package { padding: 28px; }

@@ -80,6 +80,11 @@ export const pages = {
     description: 'Legal notice and contact details for Digital Twilight, the independent creative practice of Annalisa Cosentino in Zürich.',
     image: '/images/dt-logo-full.png',
   },
+  '/newsletter-terms': {
+    title: 'Newsletter terms & privacy — Digital Twilight',
+    description: 'How Digital Twilight uses your email address for the brochure and newsletter.',
+    image: '/images/dt-logo-full.png',
+  },
 }
 
 // Strip trailing slash(es) so '/work/esnr' and '/work/esnr/' resolve the same.
