@@ -1,8 +1,15 @@
-/* Cabinet Grotesk (variable, weights 100–900), hosted with the site */
+/* Jost (headings) and Source Sans 3 (text): variable fonts, hosted with the site. Both are open source (SIL OFL). */
 @font-face {
-  font-family: 'Cabinet Grotesk';
-  src: url('/fonts/CabinetGrotesk-Variable.woff2') format('woff2');
+  font-family: 'Jost';
+  src: url('/fonts/Jost-Variable.woff2') format('woff2');
   font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  src: url('/fonts/SourceSans3-Variable.woff2') format('woff2');
+  font-weight: 200 900;
   font-style: normal;
   font-display: swap;
 }
@@ -10,7 +17,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 /*
-  Cabinet Grotesk is the site typeface for both display and text.
+  Jost is the display typeface (like Futura in the logo), Source Sans 3 is the text typeface (like Corbel).
   Type specs kept from the brand spec:
     tracking  : +20  → letter-spacing: 0.02em
     line-height: 85–90% → 0.87
@@ -22,10 +29,10 @@
   --fg-dim: rgba(255,255,255,0.45);
   --fg-muted: rgba(255,255,255,0.25);
 
-  /* Display and body font: Cabinet Grotesk, with system fallbacks */
-  --display: 'Cabinet Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  /* Display font: Jost. Text font: Source Sans 3. System fallbacks after each. */
+  --display: 'Jost', 'Futura', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --serif: var(--display);
-  --sans: 'Cabinet Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --sans: 'Source Sans 3', 'Corbel', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 
   /* Type spec tokens */
   --display-tracking: 0.02em;    /* +20 tracking */

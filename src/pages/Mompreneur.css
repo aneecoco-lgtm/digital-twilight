@@ -1,15 +1,15 @@
 /* ─── Mompreneur Power Package ───────────────────────────────── */
-/* Light page with one Vermilion accent, kept separate from the dark main site. */
+/* Light page with one brand-pink accent, kept separate from the dark main site. */
 .mp {
   --mp-bg: #ffffff;
-  --mp-soft: #fff2ed;
+  --mp-soft: #fbeef1;
   --mp-ink: #1a1414;
   --mp-muted: #5f5656;
   --mp-line: #ede4e3;
-  --mp-accent: #e8401c;       /* vermilion: fills, dot, buttons */
-  --mp-accent-deep: #c33618;
-  --mp-accent-text: #c33618;  /* deep vermilion: readable text on white */
-  --mp-serif: 'Cabinet Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --mp-accent: #b8465e;       /* brand pink: fills, dot, buttons */
+  --mp-accent-deep: #9a3349;
+  --mp-accent-text: #9a3349;  /* deep pink: readable text on white */
+  --mp-serif: var(--display);
   background: var(--mp-bg);
   color: var(--mp-ink);
   min-height: 100vh;

@@ -58,7 +58,8 @@
   letter-spacing: 0.01em;
   text-transform: uppercase;
   color: #ffffff;
-  margin: 0;
+  margin: 0 0 -0.08em;
+  padding-bottom: 0.08em; /* keeps the bottom of letters like G from being cut off */
   overflow: hidden;
 }
 .carousel-agency-line {
