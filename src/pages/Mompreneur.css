@@ -27,7 +27,8 @@
 /* No highlights: emphasised phrases look like the rest of the heading. */
 .mp em {
   font-style: normal;
-  font: inherit;
+  font-family: inherit;
+  font-weight: inherit;
   color: inherit;
 }
 
@@ -520,7 +521,7 @@
   border-radius: 4px;
 }
 @media (max-width: 600px) {
-  .mp-oneline { white-space: nowrap; font-size: min(1em, calc((100vw - 40px) / 11.3)); }
+  .mp-oneline { white-space: nowrap; font-size: min(1em, calc((100vw - 40px) / 13.6)); }
   .mp-work-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 }
 
@@ -683,21 +684,42 @@
   gap: 64px;
   align-items: center;
 }
+.mp-final { position: relative; overflow: hidden; isolation: isolate; }
+.mp-final-text { position: relative; z-index: 2; }
+/* The cut-out portrait stands on the strip's bottom edge, in front of two circles (the "moon") */
 .mp-final-photo {
-  width: clamp(240px, 26vw, 380px);
-  aspect-ratio: 4 / 5;
-  overflow: hidden;
-  border-radius: 4px;
-  background: var(--mp-ink);
-  box-shadow: 0 24px 48px -24px rgba(26, 20, 20, 0.5);
+  position: relative;
+  z-index: 1;
+  width: clamp(280px, 30vw, 460px);
+  margin: 0 clamp(0px, 4vw, 72px) -120px 0; /* cancels the strip's bottom padding so she stands on the edge */
+  align-self: end;
 }
-.mp-final-photo img {
+.mp-final-photo::before,
+.mp-final-photo::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+.mp-final-photo::before {
+  width: 135%;
+  aspect-ratio: 1;
+  background: radial-gradient(circle at 40% 35%, #c76573 0%, #b44f5e 55%, #a54352 100%);
+}
+.mp-final-photo::after {
+  width: 160%;
+  aspect-ratio: 1;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+}
+.mp .mp-final-photo img {
+  outline: none; /* the page frames photos in raspberry, but this cut-out has no frame */
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 14%;
-  filter: grayscale(1) contrast(1.04);
+  height: auto;
+  filter: drop-shadow(0 18px 30px rgba(40, 10, 20, 0.35));
 }
 .mp-final .mp-label { color: #fff; font-size: 12px; font-weight: 700; }
 .mp-final-title {
@@ -749,7 +771,7 @@
   .mp-hero { grid-template-columns: 1fr; gap: 40px; padding: 112px 20px 64px; }
   .mp-phones { max-width: 300px; margin: 0 auto; }
   .mp-final { grid-template-columns: 1fr; gap: 48px; }
-  .mp-final-photo { width: min(300px, 100%); }
+  .mp-final-photo { width: min(300px, 78%); margin: 24px auto -120px; justify-self: center; }
   .mp-phone--center { --w: min(240px, 78cqw); }
   .mp-benefits,
   .mp-who,

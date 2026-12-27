@@ -378,10 +378,10 @@ export default function Mompreneur() {
         </div>
         <figure className="mp-final-photo">
           <img
-            src="/images/mompreneur/hero.jpg"
+            src="/images/mompreneur/annalisa-cutout.webp"
             alt="Annalisa Cosentino, founder of Digital Twilight, in a black and white portrait"
-            width="1080"
-            height="1528"
+            width="696"
+            height="1100"
             loading="lazy"
           />
         </figure>
