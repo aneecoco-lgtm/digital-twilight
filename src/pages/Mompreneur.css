@@ -4,7 +4,7 @@
 .mp {
   --mp-bg: #ffffff;           /* white: the only background lime sits on */
   --mp-soft: #d9cfdd;         /* lilac: boxes and soft sections, clearly visible */
-  --mp-ink: #201820;          /* ink plum */
+  --mp-ink: #343434;          /* logo charcoal */
   --mp-muted: #6b5f69;
   --mp-line: #ded4cc;
   --mp-accent: #9b3a48;       /* raspberry as shown on screen: buttons, frames */
@@ -16,7 +16,7 @@
   --mp-combo-deep: var(--mp-accent-deep);
   --mp-lilac: #b5a4bb;        /* dusty lilac: second tag colour */
   --mp-lime: #d7ed80;         /* acid lime: only on white backgrounds */
-  --mp-lime-ink: #201820;     /* text on lime */
+  --mp-lime-ink: #343434;     /* text on lime */
   --mp-serif: var(--display);
   background: var(--mp-bg);
   color: var(--mp-ink);
