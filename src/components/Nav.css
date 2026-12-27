@@ -10,7 +10,7 @@
 }
 
 .nav--solid {
-  background: rgba(10,10,10,0.95);
+  background: rgba(52,52,52,0.95);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 }
