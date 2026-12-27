@@ -1,6 +1,6 @@
 /* ─── Selected Work Section ─────────────────────────────────── */
 .sw {
-  background: #ffffff;
+  background: #f4f1ee;
   color: #0a0a0a;
   padding: 0 0 0;
 }
@@ -52,7 +52,7 @@
 /* Image */
 .sw-img {
   overflow: hidden;
-  background: #f2f2f2;
+  background: #e8e3de;
   aspect-ratio: 4/3;
 }
 

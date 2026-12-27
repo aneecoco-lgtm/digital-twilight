@@ -1,6 +1,6 @@
 .footer {
   background: var(--bg);
-  border-top: 1px solid rgba(255,255,255,0.08);
+  border-top: 1px solid rgba(244,241,238,0.08);
 }
 
 .footer-top {
@@ -8,7 +8,7 @@
   grid-template-columns: 1fr 1fr;
   gap: 80px;
   padding: 96px 40px 80px;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
+  border-bottom: 1px solid rgba(244,241,238,0.08);
 }
 
 .footer-headline {
@@ -23,7 +23,7 @@
 }
 .footer-headline em {
   font-style: normal;
-  color: rgba(255,255,255,0.3);
+  color: rgba(244,241,238,0.3);
 }
 
 .footer-sub {
@@ -38,7 +38,7 @@
   font-size: 13px;
   letter-spacing: 0.06em;
   color: var(--fg);
-  border-bottom: 1px solid rgba(255,255,255,0.25);
+  border-bottom: 1px solid rgba(244,241,238,0.25);
   padding-bottom: 2px;
   transition: border-color 0.2s;
 }
@@ -82,23 +82,23 @@
   font-weight: 500;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.35);
+  color: rgba(244,241,238,0.35);
 }
 
 .footer-copy {
   font-size: 11px;
   letter-spacing: 0.1em;
-  color: rgba(255,255,255,0.2);
+  color: rgba(244,241,238,0.2);
 }
 
 .footer-impressum {
   font-size: 11px;
   letter-spacing: 0.1em;
-  color: rgba(255,255,255,0.35);
+  color: rgba(244,241,238,0.35);
   text-decoration: none;
   transition: color 0.2s;
 }
-.footer-impressum:hover { color: #fff; }
+.footer-impressum:hover { color: #f4f1ee; }
 
 @media (max-width: 800px) {
   .footer-top {

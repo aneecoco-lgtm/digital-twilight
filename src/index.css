@@ -25,9 +25,9 @@
 
 :root {
   --bg: #0a0a0a;
-  --fg: #ffffff;
-  --fg-dim: rgba(255,255,255,0.45);
-  --fg-muted: rgba(255,255,255,0.25);
+  --fg: #f4f1ee;
+  --fg-dim: rgba(244,241,238,0.45);
+  --fg-muted: rgba(244,241,238,0.25);
 
   /* Display font: Jost. Text font: Source Sans 3. System fallbacks after each. */
   --display: 'Jost', 'Futura', 'Helvetica Neue', Helvetica, Arial, sans-serif;

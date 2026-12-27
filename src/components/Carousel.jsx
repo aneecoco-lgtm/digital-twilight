@@ -72,9 +72,9 @@ export default function Carousel() {
       <div className="carousel-brand-name">
         <p className="carousel-founder-name">Annalisa Cosentino</p>
         <h1 className="carousel-agency-title">
-          <span className="carousel-agency-line" style={{ animationDelay: '0ms' }}>Digital</span>
+          <span className="carousel-agency-line carousel-agency-bold" style={{ animationDelay: '0ms' }}>Digital</span>
           <br />
-          <span className="carousel-agency-line" style={{ animationDelay: '140ms' }}>Twilight</span>
+          <span className="carousel-agency-line carousel-agency-light" style={{ animationDelay: '140ms' }}>Twilight</span>
         </h1>
         <div className="carousel-brand-rule" />
         <p className="carousel-agency-sub">Creative instinct, visual communication and storytelling<br />for brands, science and culture.</p>
