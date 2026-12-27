@@ -1,14 +1,22 @@
 /* ─── Mompreneur Power Package ───────────────────────────────── */
-/* Light page with one brand-pink accent, kept separate from the dark main site. */
+/* Palette "Raspberry after dark": raspberry, ink plum, warm ivory, dusty lilac, acid lime.
+   Light page, kept separate from the dark main site. */
 .mp {
-  --mp-bg: #ffffff;
-  --mp-soft: #fbeef1;
-  --mp-ink: #1a1414;
-  --mp-muted: #5f5656;
-  --mp-line: #ede4e3;
-  --mp-accent: #b8465e;       /* brand pink: fills, dot, buttons */
-  --mp-accent-deep: #9a3349;
-  --mp-accent-text: #9a3349;  /* deep pink: readable text on white */
+  --mp-bg: #ffffff;           /* white: the only background lime sits on */
+  --mp-soft: #d9cfdd;         /* lilac: boxes and soft sections, clearly visible */
+  --mp-ink: #201820;          /* ink plum */
+  --mp-muted: #6b5f69;
+  --mp-line: #ded4cc;
+  --mp-accent: #9b3a48;       /* raspberry as shown on screen: buttons, frames */
+  --mp-accent-deep: #7e2c39;  /* hover */
+  --mp-accent-text: #8a2f3d;  /* raspberry, readable as small text on ivory */
+  --mp-red: #9b3a48;
+  --mp-red-deep: #7e2c39;
+  --mp-combo: var(--mp-accent);
+  --mp-combo-deep: var(--mp-accent-deep);
+  --mp-lilac: #b5a4bb;        /* dusty lilac: second tag colour */
+  --mp-lime: #d7ed80;         /* acid lime: only on white backgrounds */
+  --mp-lime-ink: #201820;     /* text on lime */
   --mp-serif: var(--display);
   background: var(--mp-bg);
   color: var(--mp-ink);
@@ -16,31 +24,11 @@
   font-weight: 400;
 }
 
+/* No highlights: emphasised phrases look like the rest of the heading. */
 .mp em {
-  position: relative;
-  display: inline-block;
-  max-width: 100%;
-  font-family: var(--mp-serif);
   font-style: normal;
-  font-weight: 600;
-  text-transform: none;
-  letter-spacing: 0;
-  color: #fff;
-  background: var(--mp-ink);
-  line-height: 1.1;
-  padding: 0.1em 0.32em 0.14em;
-  margin-block: 0.12em 0.06em;
-}
-/* The dot sits on the label's corner, anywhere is fine: it is the brand mark. */
-.mp em::after {
-  content: '';
-  position: absolute;
-  left: -0.16em;
-  bottom: -0.12em;
-  width: 0.34em;
-  height: 0.34em;
-  border-radius: 50%;
-  background: var(--mp-accent);
+  font: inherit;
+  color: inherit;
 }
 
 /* ── Nav ── */
@@ -53,7 +41,7 @@
   justify-content: space-between;
   padding: 0 48px;
   height: 64px;
-  background: rgba(255,255,255,0.9);
+  background: rgba(255,255,255,0.92);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--mp-line);
@@ -71,8 +59,8 @@
   transition: color 0.2s;
 }
 .mp-back:hover { color: var(--mp-ink); }
-.mp-nav-cta { color: #fff; background: var(--mp-accent); padding: 9px 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; }
-.mp-nav-cta:hover { background: var(--mp-accent-deep); }
+.mp-nav-cta { color: var(--mp-lime-ink); background: var(--mp-lime); padding: 9px 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; }
+.mp-nav-cta:hover { background: var(--mp-accent-deep); color: #fff; }
 
 /* ── Shared ── */
 .mp-label {
@@ -83,6 +71,26 @@
   text-transform: uppercase;
   color: var(--mp-accent-text);
   margin-bottom: 18px;
+}
+/* A small lime dot before each section label */
+.mp-label::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: var(--mp-lime);
+  vertical-align: -2px;
+}
+/* A short lime line under each section heading */
+.mp-title::after, .mp-final-title::after {
+  content: '';
+  display: block;
+  width: 72px;
+  height: 4px;
+  margin-top: 20px;
+  background: var(--mp-lime);
 }
 .mp-title {
   font-family: var(--display);
@@ -140,8 +148,8 @@
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 .mp-btn:hover { background: var(--mp-accent); border-color: var(--mp-accent); color: #fff; }
-.mp-btn--solid { background: var(--mp-accent); border-color: var(--mp-accent); color: #fff; }
-.mp-btn--solid:hover { background: var(--mp-accent-deep); border-color: var(--mp-accent-deep); }
+.mp-btn--solid { background: var(--mp-lime); border-color: var(--mp-lime); color: var(--mp-lime-ink); }
+.mp-btn--solid:hover { background: var(--mp-accent-deep); border-color: var(--mp-accent-deep); color: #fff; }
 .mp-btn:focus-visible,
 .mp summary:focus-visible { outline: 2px solid var(--mp-ink); outline-offset: 4px; }
 
@@ -152,11 +160,11 @@
   gap: 64px;
   align-items: center;
   padding: 144px 64px 96px;
-  background: linear-gradient(180deg, var(--mp-soft) 0%, var(--mp-bg) 100%);
+  background: var(--mp-bg);
 }
 .mp-hero-title {
   font-family: var(--display);
-  font-size: clamp(44px, 6.5vw, 104px);
+  font-size: clamp(38px, 4.2vw, 68px);
   font-weight: 300;
   line-height: 1.12;
   letter-spacing: var(--display-tracking);
@@ -165,7 +173,6 @@
   margin-bottom: 28px;
 }
 /* The highlighted line is a little wider than the old serif, so set it slightly smaller to stay on one line */
-.mp-hero-title em { font-size: 0.8em; }
 
 /* Titles break evenly; paragraphs avoid a stranded last word */
 .mp-hero-title, .mp-title, .mp-final-title, .mp-pull { text-wrap: balance; }
@@ -187,7 +194,7 @@
   text-transform: uppercase;
   color: var(--mp-muted);
 }
-.mp-proof li::before { content: '— '; color: var(--mp-accent-text); }
+.mp-proof li::before { content: '— '; color: var(--mp-red); }
 
 /* Small founder byline, tucked under the proof points */
 .mp-byline {
@@ -326,7 +333,7 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 48px;
 }
-.mp-benefits > div { border-top: 4px solid var(--mp-accent); padding-top: 24px; }
+.mp-benefits > div { border-top: 4px solid var(--mp-red); padding-top: 24px; }
 .mp-benefits p { font-size: 14px; line-height: 1.6; color: var(--mp-muted); }
 
 /* ── Weeks ── */
@@ -379,7 +386,7 @@
   top: 0.8em;
   width: 8px;
   height: 2px;
-  background: var(--mp-accent-text);
+  background: var(--mp-red);
 }
 
 /* ── Video ── */
@@ -455,7 +462,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--mp-accent);
+  background: var(--mp-red);
 }
 .mp-package .mp-btn { align-self: flex-start; }
 .mp-package--main { border: 2px solid var(--mp-accent); background: var(--mp-soft); }
@@ -537,7 +544,7 @@
 /* ── Testimonial ── */
 .mp-testimonial { background: var(--mp-soft); border-top: none; }
 .mp-testimonial .mp-head { position: relative; }
-.mp .mp-heart { position: absolute; top: 64px; right: 120px; width: clamp(110px, 11vw, 150px); height: auto; outline: none; }
+.mp .mp-heart { position: absolute; top: 40px; right: 120px; width: clamp(110px, 11vw, 150px); height: auto; outline: none; }
 .mp-story-photos {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -616,10 +623,11 @@
 .mp-quote figcaption::before { content: '— '; }
 .mp-made { display: flex; flex-wrap: wrap; gap: 8px; }
 /* forces this tag onto its own line under the others */
+.mp-made li:nth-child(even) { background: var(--mp-lilac); color: var(--mp-ink); }
 .mp-made li.mp-made-break { flex-basis: 100%; height: 0; padding: 0; margin-top: -8px; background: none; }
 .mp-made li {
   padding: 6px 12px;
-  background: var(--mp-accent);
+  background: var(--mp-combo);
   border-radius: 999px;
   white-space: nowrap;
   font-size: 12px;
@@ -666,7 +674,7 @@
   padding-block: 120px;
   background: var(--mp-accent);
   border-top: none;
-  color: var(--mp-ink);
+  color: #fff;
 }
 /* Text on the left, portrait on the right */
 .mp-final {
@@ -691,7 +699,7 @@
   object-position: center 14%;
   filter: grayscale(1) contrast(1.04);
 }
-.mp-final .mp-label { color: var(--mp-ink); font-size: 12px; font-weight: 700; }
+.mp-final .mp-label { color: #fff; font-size: 12px; font-weight: 700; }
 .mp-final-title {
   font-family: var(--display);
   font-size: clamp(40px, 5vw, 80px);
@@ -699,23 +707,24 @@
   line-height: 1.1;
   letter-spacing: var(--display-tracking);
   text-transform: uppercase;
-  color: var(--mp-ink);
+  color: #fff;
   margin-bottom: 28px;
 }
-.mp-final-title em::after { background: var(--mp-bg); }
-.mp-final .mp-lede { margin-bottom: 36px; color: var(--mp-ink); font-size: 17px; font-weight: 500; }
-.mp-final .mp-btn--solid { background: var(--mp-ink); color: var(--mp-accent); border-color: var(--mp-ink); }
-.mp-final .mp-btn--solid:hover { background: #000; }
-.mp-final .mp-btn:focus-visible { outline-color: var(--mp-ink); }
+.mp-final .mp-lede { margin-bottom: 36px; color: #fff; font-size: 17px; font-weight: 500; }
+/* Lime only sits on white. On raspberry and lilac, the same pieces use raspberry or white. */
+.mp-final, .mp-testimonial, .mp-signup, .mp-signup-done { --mp-lime: var(--mp-accent); --mp-lime-ink: #fff; }
+.mp-final { --mp-lime: #fff; --mp-lime-ink: var(--mp-accent-deep); }
+.mp-final .mp-btn--solid:hover { background: var(--mp-ink); color: #fff; border-color: var(--mp-ink); }
+.mp-final .mp-btn:focus-visible { outline-color: #fff; }
 .mp-email {
   display: block;
   margin-top: 24px;
   font-size: 13px;
   letter-spacing: 0.06em;
-  color: var(--mp-ink);
+  color: #fff;
   text-decoration: underline;
 }
-.mp-email:hover { color: #000; }
+.mp-email:hover { color: #fff; opacity: 0.85; }
 
 .mp-footer {
   display: flex;

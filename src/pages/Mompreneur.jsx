@@ -123,7 +123,7 @@ export default function Mompreneur() {
             You have the idea.<br /><em>I'll build the brand</em><br />in 3 weeks.
           </h1>
           <p className="mp-hero-sub">
-            Logo, professional photos and a website, done for you by one person
+            Logo and branding foundation, professional photos and a website, done for you by one person
             who works around your family's schedule.
           </p>
           <div className="mp-actions">
